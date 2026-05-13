@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота 4</title>
+
+    <link rel="stylesheet" href="./assets/style.css">
+</head>
+
+<body>
+
+    <header>
+
+        <h1>Публічне управління та адміністрування</h1>
+
+        <nav>
+            <ul class="navigation">
+
+                <li>
+                    <a href="./index.html">Головна</a>
+                </li>
+
+                <li>
+                    <a href="./group.html">Робоча група</a>
+                </li>
+
+                <li>
+                    <a href="./competencies.html">Компетенції</a>
+                </li>
+
+                <li>
+                    <a href="./components.html">Компоненти</a>
+                </li>
+
+                <li>
+                    <a href="./graph.html">Схема</a>
+                </li>
+
+            </ul>
+        </nav>
+
+    </header>
+
+    <main class="container">
+
+        <p class="subtitle">
+            Рівень вищої освіти: магістр
+        </p>
+
+        <p class="subtitle">
+            Галузь знань: D - Бізнес, адміністрування та право
+        </p>
+
+        <p class="subtitle">
+            Спеціальність: D4 - Публічне управління та адміністрування
+        </p>
+
+        <h2 id="goal">
+            Мета освітньо-професійної програми
+        </h2>
+
+        <p>
+            Професійна підготовка висококваліфікованих відповідальних
+            фахівців за спеціальністю D4 "Публічне управління
+            та адміністрування", які спроможні розробляти,
+            аналізувати й реалізовувати публічну політику;
+            творчо, ефективно й результативно виконувати
+            управлінські функції та надавати адміністративні
+            послуги; сприяти інноваційним процесам у суспільстві
+            з метою утвердження соціальної справедливості,
+            демократії, забезпечення прав і свобод людини,
+            сталого розвитку на основі світових та європейських стандартів.
+        </p>
+
+        <section class="form-section">
+
+            <h2>
+                Форма для подачі заявки на грантове фінансування
+            </h2>
+
+            <div class="form-container">
+
+                <form id="feedbackForm" method="POST">
+
+                    <p>
+                        <input
+                            type="text"
+                            name="fullname"
+                            required
+                            placeholder="П.І.Б"
+                        >
+                    </p>
+
+                    <p>
+                        <input
+                            type="number"
+                            min="0"
+                            max="200"
+                            step="0.1"
+                            name="avg_points"
+                            required
+                            placeholder="Середній бал"
+                        >
+                    </p>
+
+                    <p>
+                        <input
+                            type="url"
+                            name="portfolio"
+                            required
+                            placeholder="Посилання на портфоліо"
+                        >
+                    </p>
+
+                    <p>
+                        <textarea
+                            required
+                            placeholder="Есе"
+                            name="essay"
+                            rows="6"
+                        ></textarea>
+                    </p>
+
+                    <p>
+                        <button type="submit">
+                            Надіслати
+                        </button>
+                    </p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            Сидоряк Ю.П © ІФНТУНГ, 2026 р.
+        </p>
+    </footer>
+
+</body>
+
+</html>
